@@ -1,0 +1,14 @@
+# Ambiente virtual
+env/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Arquivos do VSCode
+.vscode/
+
+# Arquivos temporários
+*.log
