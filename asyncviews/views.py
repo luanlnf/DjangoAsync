@@ -20,6 +20,6 @@ async def http_call_async(request):
         return JsonResponse({"success": True, "data": results}, status=200)
 
     except Exception as e:
-        # Retorna resposta 500 personalizada se ocorrer erro
+        # Retorna resposta 500 Internal Server Error
         return JsonResponse({"success": False, "error": str(e)}, status=500)
 
